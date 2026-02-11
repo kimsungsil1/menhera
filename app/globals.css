@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+.container-base {
+  @apply mx-auto max-w-6xl px-4;
+}
+
+h1, h2, h3 {
+  @apply tracking-tight;
+}
+
+.prose-link {
+  @apply text-primary underline underline-offset-2;
+}
